@@ -10,7 +10,7 @@ public static void main(String[] args) {
    System.out.println(student.college);
    System.out.println(s2.name);
    System.out.println(student.college);
-   System.out.println();
+   
    student s3=new student();
    System.out.println(s3.course);
 
