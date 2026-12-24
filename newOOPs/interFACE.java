@@ -3,10 +3,14 @@ public class interFACE {
         
 
         car c1=new fuelcar();
-      //  car c2 =new elecar();
+        car c2 =new elecar();
       c1.start();
       c1.accelerate();
       c1.brake();
+      System.out.println();
+      c2.start();
+      c2.accelerate();
+      c2.brake();
         
     }
 }
@@ -31,14 +35,14 @@ public class interFACE {
     }
 }
 
-//   class elecar implements car{
-//     public void start(){
-//         System.out.println("Electric car srtarted");
-//     }
-//     public void accelerate(){
-//         System.out.println("electric car is accelerating ");
-//     }
-//     public void brake(){
-//         System.out.println("Electric car is sytopping");
-//     }
-//   }
+  class elecar implements car{
+    public void start(){
+        System.out.println("Electric car srtarted");
+    }
+    public void accelerate(){
+        System.out.println("electric car is accelerating ");
+    }
+    public void brake(){
+        System.out.println("Electric car is sytopping");
+    }
+  }
