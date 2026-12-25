@@ -3,7 +3,7 @@ public class sup {
 
   enggstudent s1=new enggstudent("rohan",20,95,"GCOEY");
           s1.print();
-          System.out.println(s1);
+          
         
     }
 }
