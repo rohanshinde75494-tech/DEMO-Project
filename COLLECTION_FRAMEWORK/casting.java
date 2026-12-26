@@ -8,7 +8,7 @@ public class casting {
      //    a.bark(); -------------->>Not accept because a refers to animal class 
 
 
-     
+     //------------>down casting
      Object obj="rohan";
      //String s=obj;------------>> give error because object cannot identify the string type
      String s=(String)obj;
