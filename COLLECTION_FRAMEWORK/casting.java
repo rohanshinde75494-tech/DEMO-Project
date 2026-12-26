@@ -3,8 +3,16 @@
 public class casting {
     public static void main(String[] args) {
         animal a=new dog();
+        //---------------------->>UPCASTING
         a.sound();
      //    a.bark(); -------------->>Not accept because a refers to animal class 
+
+
+     
+     Object obj="rohan";
+     //String s=obj;------------>> give error because object cannot identify the string type
+     String s=(String)obj;
+     System.out.println(s);
 
     }
 
