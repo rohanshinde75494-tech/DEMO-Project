@@ -6,12 +6,18 @@ public class iteratorCONSTRUCTION {
 
     String[] names={"Rohan","Mohan","Sham","ram"};
 
+nameContainer cn=new nameContainer(names);
+     Iterator<String> it=cn.iterator();
 
-    // Iterator<String> it=
+     while(it.hasNext())
+     {
+        System.out.println(it.next());
+     }
     
    }
-
 }
+
+
 class nameContainer implements Iterable<String>{
 
 private String[] names;
@@ -22,7 +28,8 @@ nameContainer(String[] names){
     this.size=names.length;
     
 }
-public Iterator<String> iterator(){
+@Override
+ public  Iterator<String> iterator(){
     return new nameContainerIterator();
 }
 
@@ -45,3 +52,4 @@ private class nameContainerIterator implements Iterator<String>{
 
 
 }
+
