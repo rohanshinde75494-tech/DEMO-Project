@@ -7,12 +7,16 @@ public class iteratorCONSTRUCTION {
     String[] names={"Rohan","Mohan","Sham","ram"};
 
 nameContainer cn=new nameContainer(names);
-     Iterator<String> it=cn.iterator();
+//      Iterator<String> it=cn.iterator();
 
-     while(it.hasNext())
-     {
-        System.out.println(it.next());
-     }
+//      while(it.hasNext())
+//      {
+//         System.out.println(it.next());
+//      }
+
+    for(String name : cn ){
+        System.out.println(name);
+    }
     
    }
 }
