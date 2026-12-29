@@ -16,5 +16,9 @@ public class collectionsMETHOD {
                  //=====================check the array is empty or
 
         System.out.println("Check the value is present in lost or not : "+c.contains(2));
+
+        System.out.println(c.add(4));
+
+        System.out.println(c.remove(2));
     }
 }
