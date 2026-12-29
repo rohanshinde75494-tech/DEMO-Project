@@ -24,5 +24,8 @@ public class collectionsMETHOD {
         for(int i : c){
                   System.out.println(i);
         }
+
+        c.addAll(List.of(6,7,8,9,0));
+        System.out.println(c);
     }
 }
