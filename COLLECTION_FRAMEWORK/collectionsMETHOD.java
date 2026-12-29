@@ -33,7 +33,11 @@ public class collectionsMETHOD {
         c.removeAll(List.of(1,2));
         System.out.println(c);
 
-        c.retainAll(List.of(8,9));
+        c.retainAll(List.of(8,9,7,11));
+        System.out.println(c);
+
+
+        c.clear();
         System.out.println(c);
     }
 }
