@@ -17,8 +17,12 @@ public class collectionsMETHOD {
 
         System.out.println("Check the value is present in lost or not : "+c.contains(2));
 
-        System.out.println(c.add(4));
+        System.out.println(c.add(5));
 
         System.out.println(c.remove(2));
+
+        for(int i : c){
+                  System.out.println(i);
+        }
     }
 }
