@@ -14,10 +14,16 @@ public class listmethods {
       //  list.remove(1);
       //  System.out.println(list);
 
-           list.addAll(1,List.of(7,8,9));
-           System.out.println(list);
+        //    list.addAll(1,List.of(7,8,9));
+        //    System.out.println(list);
 
-           System.out.println(list.indexOf(3));
+        //    System.out.println(list.indexOf(3));
+
+           ListIterator<Integer> it=list.listIterator(3);
+
+           while(it.hasPrevious()){
+              System.out.println(it.previous());
+           }
        
     }
 }
