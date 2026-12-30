@@ -6,7 +6,10 @@ public class mapANDset {
         set.add(1);
         set.add(2);
         set.add(3);
-        
+        set.add(2);
+        for( int i : set){
+            System.out.println(set.contains(i));
+        }
         System.out.println(set.contains(2));
 
         Map<Integer,String> map=new HashMap<>();
