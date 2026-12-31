@@ -16,5 +16,9 @@ public class treeset {
         ts.add(90);
         System.out.println(ts.first());
         System.out.println(ts.last());
+
+        System.out.println(ts.headSet(30));
+        System.out.println(ts.tailSet(30));
+        System.out.println(ts.subSet(10, 30));
     }
 }
