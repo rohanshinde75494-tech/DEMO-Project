@@ -14,8 +14,11 @@ public class treemap {
           System.out.println(map.put(101,"kamal"));
           System.out.println(map.get(101));
 
-          System.out.println(map);
-          map.clear();
-          System.out.println(map);
+        //   System.out.println(map);
+        //   map.clear();
+        //   System.out.println(map);
+
+        System.out.println(map.keySet());
+        System.out.println(map.values());
     }
 }
