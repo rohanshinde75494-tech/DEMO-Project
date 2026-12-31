@@ -26,5 +26,13 @@ public class treeset {
 
         System.out.println(ts.lower(30));
         System.out.println(ts.floor(30));
+
+        System.out.println(ts.pollFirst());
+        System.out.println(ts);
+        System.out.println(ts.pollLast());
+        System.out.println(ts);
+
+        System.out.println(ts.descendingSet());
+        System.out.println();
     }
 }
