@@ -1,4 +1,5 @@
- list.addAll(1,List.of(7,8,9));
-        //    System.out.println(list);
-
-        //    System.out.println(list.indexOf(3));
+ ts.add(1);
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        ts.add(90);
