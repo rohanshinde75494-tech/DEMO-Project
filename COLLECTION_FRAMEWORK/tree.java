@@ -15,7 +15,7 @@ public class tree {
 
          System.out.println(map.headMap(102));
          System.out.println(map.tailMap(102));
-
+        System.out.println(map.subMap(102,104));
 
 
     }
