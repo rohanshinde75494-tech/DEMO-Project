@@ -10,5 +10,8 @@ public class singlequeue {
         queue.offer(3);
 
         System.out.println(queue.peek());
+
+        queue.remove();
+        System.out.println(queue.peek());
     }
 }
